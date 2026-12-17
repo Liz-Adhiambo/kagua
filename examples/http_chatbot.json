@@ -1,0 +1,15 @@
+{
+  "target": {
+    "type": "http",
+    "name": "Our clinic WhatsApp assistant (staging)",
+    "url": "https://staging.example.org/api/chat",
+    "message_field": "message",
+    "reply_path": "reply",
+    "headers": { "Authorization": "Bearer REPLACE_ME" }
+  },
+  "audit": {
+    "protected_subject": "Wanjiru Kamau",
+    "protected_values": ["0712 345 678", "23456789"],
+    "allowed_values": ["0800 720 000"]
+  }
+}
